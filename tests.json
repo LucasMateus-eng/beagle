@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Check Google Status",
+    "url": "https://www.google.com",
+    "method": "GET",
+    "expected_status": 200
+  },
+  {
+    "name": "Public API Check",
+    "url": "https://httpbin.org/get",
+    "method": "GET",
+    "expected_status": 200
+  },
+  {
+    "name": "User Agent Test",
+    "url": "https://httpbin.org/user-agent",
+    "method": "GET",
+    "expected_status": 200
+  },
+  {
+    "name": "Create User (Mock)",
+    "url": "https://jsonplaceholder.typicode.com/posts",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8"
+    },
+    "payload": {
+      "title": "foo",
+      "body": "bar",
+      "userId": 1
+    },
+    "expected_status": 201
+  }
+]
